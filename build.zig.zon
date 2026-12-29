@@ -1,0 +1,8 @@
+.{
+    .name = .t3tools_semver,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xf2870df1343dbdef,
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "LICENSE", "README.md", "CHANGELOG.md" },
+}
